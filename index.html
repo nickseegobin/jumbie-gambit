@@ -154,6 +154,12 @@ section{padding:clamp(56px,7vw,92px) 0}
 .community p{font-size:20px;color:#DCD3EA;max-width:480px;margin-bottom:26px}
 .community img{max-width:340px;margin:0 auto;filter:drop-shadow(0 24px 40px rgba(0,0,0,.55))}
 .cta-row{display:flex;flex-wrap:wrap;gap:12px}
+.community .lede2{font-size:17px;color:var(--mist);margin:-10px 0 26px}
+.follow{font:700 13px/1.2 "Roboto Condensed";letter-spacing:.2em;text-transform:uppercase;color:var(--gold);margin:30px 0 12px}
+.socials{display:flex;flex-wrap:wrap;gap:8px}
+.soc{display:inline-flex;align-items:center;gap:7px;min-height:42px;padding:0 13px 0 11px;border-radius:999px;text-decoration:none;background:rgba(245,239,227,.06);border:1px solid rgba(245,239,227,.3);font:700 13px/1 "Roboto Condensed";letter-spacing:.06em;text-transform:uppercase;transition:border-color .15s,color .15s,transform .15s}
+.soc svg{width:18px;height:18px;fill:currentColor;flex:none}
+.soc:hover{border-color:var(--gold);color:var(--gold);transform:translateY(-2px)}
 
 footer{border-top:1px solid rgba(245,239,227,.08);padding:34px 0 40px;text-align:center;color:var(--mist);font-size:14px}
 footer img{width:160px;margin:0 auto 12px}
@@ -385,13 +391,23 @@ footer nav{display:flex;justify-content:center;flex-wrap:wrap;gap:8px 22px;margi
     <div class="wrap community">
       <div>
         <div class="sec-head">
-          <h2 id="community-title">Help us make more bacchanal</h2>
+          <p class="eyebrow">Be a part of it</p>
+          <h2 id="community-title">We need you!</h2>
           <div class="woven" aria-hidden="true"></div>
         </div>
-        <p>Something confusing? A brilliant moment? A monster of a bug? Tell us what happened.</p>
+        <p>If you like the project, we need your support. The Jumbie Gambit is a love letter to Caribbean culture and the folklore we grew up with.</p>
+        <p class="lede2"><strong style="color:var(--cream)">Like, follow, share.</strong> Be a part of it. And if something is confusing, brilliant or a monster of a bug, tell us on Discord.</p>
         <div class="cta-row">
           <a class="btn discord" data-href="discord" href="https://discord.gg/95H6acF4yM"><svg class="dc" viewBox="0 0 24 24" aria-hidden="true" style="width:22px;height:22px"><path fill="currentColor" d="M20.3 4.4A19.6 19.6 0 0 0 15.4 3l-.6 1.3a18 18 0 0 0-5.6 0L8.6 3a19.5 19.5 0 0 0-4.9 1.5C.6 9.1-.3 13.7.2 18.2a19.7 19.7 0 0 0 6 3l1.3-2.1a12.7 12.7 0 0 1-2-1l.5-.4a14 14 0 0 0 12 0l.5.4c-.6.4-1.3.7-2 1l1.3 2.1a19.6 19.6 0 0 0 6-3c.5-5.2-.9-9.7-3.5-13.8zM8.1 15.4c-1.2 0-2.1-1.1-2.1-2.4s.9-2.4 2.1-2.4 2.1 1.1 2.1 2.4-.9 2.4-2.1 2.4zm7.8 0c-1.2 0-2.1-1.1-2.1-2.4s.9-2.4 2.1-2.4 2.1 1.1 2.1 2.4-.9 2.4-2.1 2.4z"/></svg>Share feedback on Discord</a>
           <a class="btn ghost" href="#download">Get the demo</a>
+        </div>
+        <p class="follow">Follow The Jumbie Gambit</p>
+        <div class="socials">
+            <a class="soc" href="https://www.facebook.com/TheJumbieGambit/" aria-label="Facebook" title="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 21v-7.5h2.5l.4-3h-2.9V8.6c0-.9.3-1.5 1.5-1.5h1.5V4.4c-.3 0-1.2-.1-2.2-.1-2.2 0-3.7 1.3-3.7 3.8v2.4H8v3h2.6V21h2.9z"/></svg><span>Facebook</span></a>
+            <a class="soc" href="https://www.instagram.com/thejumbiegambit/" aria-label="Instagram" title="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 7.3A4.7 4.7 0 1 0 12 16.7 4.7 4.7 0 0 0 12 7.3zm0 7.8a3.1 3.1 0 1 1 0-6.2 3.1 3.1 0 0 1 0 6.2zM17 5.9a1.1 1.1 0 1 0 0 2.2 1.1 1.1 0 0 0 0-2.2zM20.9 7.3c-.1-1.5-.4-2.8-1.5-3.9S17 2 15.5 1.9C14 1.8 9.9 1.8 8.4 1.9 7 2 5.6 2.3 4.5 3.4S3 5.8 2.9 7.3c-.1 1.5-.1 5.6 0 7.2.1 1.5.4 2.8 1.5 3.9s2.4 1.4 3.9 1.5c1.5.1 5.6.1 7.2 0 1.5-.1 2.8-.4 3.9-1.5s1.4-2.4 1.5-3.9c.1-1.6.1-5.7 0-7.2zm-2 9a3.2 3.2 0 0 1-1.8 1.8c-1.3.5-4.3.4-5.1.4s-3.9.1-5.1-.4a3.2 3.2 0 0 1-1.8-1.8c-.5-1.3-.4-4.3-.4-5.1s-.1-3.9.4-5.1a3.2 3.2 0 0 1 1.8-1.8c1.3-.5 4.3-.4 5.1-.4s3.9-.1 5.1.4a3.2 3.2 0 0 1 1.8 1.8c.5 1.3.4 4.3.4 5.1s.1 3.9-.4 5.1z"/></svg><span>Instagram</span></a>
+            <a class="soc" href="https://www.tiktok.com/@thejumbiegambitgame" aria-label="TikTok" title="TikTok"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19.6 8.3a6.3 6.3 0 0 1-3.7-1.2v5.5a5 5 0 1 1-5-5c.3 0 .6 0 .9.1v2.8a2.3 2.3 0 1 0 1.6 2.1V2h2.6a3.7 3.7 0 0 0 3.6 3.6v2.7z"/></svg><span>TikTok</span></a>
+            <a class="soc" href="https://www.youtube.com/@TheJumbieGambit" aria-label="YouTube" title="YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22.5 7.2a2.8 2.8 0 0 0-2-2C18.8 4.8 12 4.8 12 4.8s-6.8 0-8.5.4a2.8 2.8 0 0 0-2 2C1.1 8.9 1.1 12 1.1 12s0 3.1.4 4.8a2.8 2.8 0 0 0 2 2c1.7.4 8.5.4 8.5.4s6.8 0 8.5-.4a2.8 2.8 0 0 0 2-2c.4-1.7.4-4.8.4-4.8s0-3.1-.4-4.8zM9.8 15.1V8.9l5.7 3.1-5.7 3.1z"/></svg><span>YouTube</span></a>
+            <a class="soc" href="https://x.com/thejumbiegambit" aria-label="X" title="X"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.8 3h3.1l-6.8 7.7 8 10.3h-6.2l-4.9-6.3L5.4 21H2.3l7.2-8.3L1.8 3h6.4l4.4 5.8L17.8 3zm-1.1 16.2h1.7L7.3 4.7H5.5l11.2 14.5z"/></svg><span>X</span></a>
         </div>
       </div>
       <img width="788" height="820" src="assets/img/papa-bois-clay.webp" loading="lazy" alt="Papa Bois, guardian of the forest, with his staff and a green spirit flame">
@@ -405,6 +421,11 @@ footer nav{display:flex;justify-content:center;flex-wrap:wrap;gap:8px 22px;margi
   <nav aria-label="Footer">
     <a data-href="discord" href="https://discord.gg/95H6acF4yM">Discord</a>
     <a data-href="releases" href="https://github.com/nickseegobin/jumbie-gambit/releases">All releases</a>
+    <a href="https://www.facebook.com/TheJumbieGambit/">Facebook</a>
+    <a href="https://www.instagram.com/thejumbiegambit/">Instagram</a>
+    <a href="https://www.tiktok.com/@thejumbiegambitgame">TikTok</a>
+    <a href="https://www.youtube.com/@TheJumbieGambit">YouTube</a>
+    <a href="https://x.com/thejumbiegambit">X</a>
   </nav>
 </footer>
 
