@@ -6,12 +6,18 @@ A two-player card duel of tricks, magic and bluffing, featuring Caribbean monste
 
 ## Download the free demo
 
-**Working Build 6.4** · released 19 Nov 2026 · expires 1 Jan 2027
+**Working Build 6.5** · released 26 Nov 2026 · expires 1 Jan 2027
 
 | Platform | Download | Size |
 |---|---|---|
-| Windows 10 or later | [TheJumbieGambit-wb6.4-Windows.zip](https://github.com/nickseegobin/jumbie-gambit/releases/download/wb6.4/TheJumbieGambit-wb6.4-Windows.zip) | 105 MB |
-| macOS | [TheJumbieGambit-wb6.4-Mac.zip](https://github.com/nickseegobin/jumbie-gambit/releases/download/wb6.4/TheJumbieGambit-wb6.4-Mac.zip) | 113 MB |
+| Windows 10 or later | [TheJumbieGambit-wb6.5-Windows.zip](https://github.com/nickseegobin/jumbie-gambit/releases/download/wb6.5/TheJumbieGambit-wb6.5-Windows.zip) | 105 MB |
+| macOS | [TheJumbieGambit-wb6.5-Mac.zip](https://github.com/nickseegobin/jumbie-gambit/releases/download/wb6.5/TheJumbieGambit-wb6.5-Mac.zip) | 113 MB |
+
+## Android closed beta (Google Play)
+
+1. Join the testers group with the same Google account you use on your Android phone: https://groups.google.com/g/jumbie-gambit-testers
+2. Open https://play.google.com/apps/testing/com.efoundrydigital.jumbiegambit, tap **Become a tester**, then install from the Play Store.
+3. Keep it installed for 14 days: Google only counts testers who stay opted in for the whole test.
 
 Download page with install help: **https://nickseegobin.github.io/jumbie-gambit/**
 
