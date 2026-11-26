@@ -150,9 +150,10 @@ section{padding:clamp(56px,7vw,92px) 0}
 .steps strong{color:var(--cream)}
 
 /* Community */
-.community{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:36px;align-items:center}
+.community{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:center}
 .community p{font-size:20px;color:#DCD3EA;max-width:480px;margin-bottom:26px}
-.community img{max-width:340px;margin:0 auto;filter:drop-shadow(0 24px 40px rgba(0,0,0,.55))}
+.community .cfig{position:relative;align-self:stretch;min-height:420px;margin-right:min(calc(0px - var(--gutter)),calc((var(--wrap) - 100vw)/2 - var(--gutter)))}
+.community .cfig img{position:absolute;inset:0;width:100%;height:100%;max-width:none;object-fit:contain;object-position:left center;filter:drop-shadow(0 24px 40px rgba(0,0,0,.55))}
 .cta-row{display:flex;flex-wrap:wrap;gap:12px}
 .cta-steps{gap:26px}
 .cta-steps p{margin-bottom:14px}
@@ -172,7 +173,8 @@ footer nav{display:flex;justify-content:center;flex-wrap:wrap;gap:8px 22px;margi
   .top nav .hide-m{display:none!important}
   .meta{grid-template-columns:repeat(2,minmax(0,1fr))}
   .about,.community{grid-template-columns:1fr}
-  .community img{order:-1;max-width:240px}
+  .community .cfig{order:-1;min-height:0;height:320px;margin-right:0}
+  .community .cfig img{object-position:center}
 }
 @media (max-width:640px){
   :root{--header:58px}
@@ -413,7 +415,7 @@ footer nav{display:flex;justify-content:center;flex-wrap:wrap;gap:8px 22px;margi
             <div class="cta-row"><button type="button" class="btn sm" id="share-btn"><svg viewBox="0 0 24 24" aria-hidden="true" style="width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.6 13.5 6.8 4M15.4 6.5l-6.8 4"/></svg><span>Share this page</span></button><a class="btn sm ghost" href="#download">Get the demo</a></div></div></li>
         </ol>
       </div>
-      <img width="788" height="820" src="assets/img/papa-bois-clay.webp" loading="lazy" alt="Papa Bois, guardian of the forest, with his staff and a green spirit flame">
+      <div class="cfig"><img width="788" height="820" src="assets/img/papa-bois-clay.webp" loading="lazy" alt="Papa Bois, guardian of the forest, with his staff and a green spirit flame"></div>
     </div>
   </section>
 </main>
